@@ -1,0 +1,9 @@
+package org.phone;
+//parent Class
+public class Externalstorage {
+	
+	public void size() {
+		System.out.println("6.7");
+	}
+
+}
